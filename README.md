@@ -1,8 +1,14 @@
-# CareerPath Agent 🎯
+# CareerPath Agent
 
 CareerPath Agent is an AI-powered career guidance assistant designed to help users discover career paths that fit their skills, interests, education, and real-world constraints. It combines conversational AI, retrieval-augmented generation (RAG), live web-grounded market insights, and adaptive reasoning to provide personalized and explainable career recommendations.
 
 This project supports the goal of SDG 8: Decent Work and Economic Growth by helping individuals make better-informed decisions about education, career transitions, and skill development.
+
+## Preview
+
+![CareerPath Agent Recommendation Report](docs/careerpath_demo.png)
+
+*Streamlit UI rendered with sample output from [`example_chat_output.md`](example_chat_output.md).*
 
 ## Why this project?
 
